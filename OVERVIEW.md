@@ -1,0 +1,1 @@
+Ayu Light for Paseo, using the interface colors of the ayu theme for VS Code: near-white surfaces, soft gray text and the orange accent. Select it in Settings > Appearance. It changes interface colors only. Code highlighting and most terminal colors stay on Paseo's own light palette, because Paseo themes cannot set them.

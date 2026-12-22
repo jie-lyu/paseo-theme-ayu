@@ -1,0 +1,20 @@
+{
+  "name": "paseo-theme-ayu",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ayu Light app theme for Paseo, using the colors of the ayu theme for VS Code.",
+  "keywords": ["paseo", "paseo-plugin", "theme", "ayu"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jie-lyu/paseo-theme-ayu.git"
+  },
+  "files": ["paseo-plugin.json", "index.client.ts", "OVERVIEW.md", "OVERVIEW.*.md", "assets/"],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.3",
+    "typescript": "^5.9.3"
+  }
+}

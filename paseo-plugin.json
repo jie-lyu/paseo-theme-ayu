@@ -1,0 +1,11 @@
+{
+  "id": "paseo-theme-ayu",
+  "name": "Ayu",
+  "description": "Ayu Light app theme, using the colors of the ayu theme for VS Code.",
+  "media": [
+    "assets/ayu-light.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.22.3"
+  }
+}
