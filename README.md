@@ -18,7 +18,7 @@ Then select **Ayu Light** in **Settings > Appearance**.
 
 Backgrounds, text, borders, the accent color and the sidebar. Each value in [`index.client.ts`](index.client.ts) names the ayu color it comes from.
 
-Paseo themes cannot set syntax highlighting or most terminal colors, so those stay on Paseo's light palette.
+Paseo themes cannot set syntax highlighting or most terminal colors. Code uses the theme chosen under **Syntax** in **Settings > Appearance**, which has no ayu option, and the terminal keeps Paseo's light palette.
 
 ## Development
 
