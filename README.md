@@ -1,6 +1,6 @@
 # paseo-theme-ayu
 
-[Ayu](https://github.com/ayu-theme/vscode-ayu) Light as an app theme for [Paseo](https://paseo.sh). The colors come from the VS Code version of ayu.
+Ayu Light as an app theme for [Paseo](https://paseo.sh). The colors come from [ayu for VS Code](https://github.com/ayu-theme/vscode-ayu).
 
 ![Ayu Light in Paseo's appearance settings](assets/ayu-light.png)
 
@@ -22,7 +22,7 @@ Paseo themes cannot set syntax highlighting or most terminal colors. Code uses t
 
 ## Terminal colors
 
-Optional, for [fish](https://fishshell.com). Add this to `~/.config/fish/config.fish` to give Paseo's terminal the 16 ANSI colors of ayu Light, then open a new terminal:
+Optional, for [fish](https://fishshell.com). Add this to `~/.config/fish/config.fish` to give Paseo's terminal the 16 ANSI colors of Ayu Light, then open a new terminal:
 
 ```fish
 # Ayu Light colors for Paseo's terminal. Sent on every prompt because Paseo resets them on reload.
